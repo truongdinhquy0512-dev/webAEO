@@ -1,0 +1,24 @@
+# robots.txt — QUAN TRỌNG: Cho phép AI crawlers
+User-agent: *
+Allow: /
+Sitemap: https://yourdomain.com/sitemap.xml
+
+# Cho phép các AI crawlers chính
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+# Chặn các bot spam (tùy chọn)
+User-agent: SemrushBot
+Crawl-delay: 10
